@@ -1,0 +1,23 @@
+# Build artifacts
+/target
+**/target
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded files (local dev)
+/uploads
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# sqlx offline cache (keep .sqlx if you commit it intentionally)
+# .sqlx/
